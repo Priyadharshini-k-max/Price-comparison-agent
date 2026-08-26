@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel — Price Comparison Agent</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/admin.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-left">🛡️ <span>Admin Panel</span></div>
+    <div class="navbar-right">
+      <span id="userGreeting" class="user-greeting"></span>
+      <a href="/dashboard" class="nav-btn">🔍 Go to Agent</a>
+      <a href="/logout" class="nav-btn logout-btn">Logout</a>
+    </div>
+  </nav>
+
+  <div class="wrap">
+    <header>
+      <div class="badge">🛡️ Admin Only</div>
+      <h1>Admin Dashboard</h1>
+      <p class="sub">Monitor users, search activity, and platform stats.</p>
+    </header>
+
+    <div class="stats-grid" id="statsGrid">
+      <div class="stat-card">
+        <div class="stat-value" id="totalUsers">—</div>
+        <div class="stat-label">Total Users</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="totalSearches">—</div>
+        <div class="stat-label">Total Searches Run</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="topQuery">—</div>
+        <div class="stat-label">Most Searched Product</div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3>👥 Registered Users</h3>
+      <table class="admin-table" id="usersTable">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Role</th>
+            <th>Searches</th>
+            <th>Joined</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="usersTableBody"></tbody>
+      </table>
+    </div>
+
+    <div class="panel-columns">
+      <div class="panel">
+        <h3>🔥 Top Searched Products</h3>
+        <div id="topQueriesList"></div>
+      </div>
+      <div class="panel">
+        <h3>🕐 Recent Activity</h3>
+        <div id="recentActivityList"></div>
+      </div>
+    </div>
+  </div>
+
+<script src="/static/admin.js"></script>
+</body>
+</html>

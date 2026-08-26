@@ -1,0 +1,84 @@
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 30px;
+}
+.stat-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  text-align: center;
+}
+.stat-value { font-size: 32px; font-weight: 800; background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.stat-label { color: var(--muted); font-size: 13px; margin-top: 6px; }
+
+.panel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px;
+  margin-bottom: 24px;
+}
+.panel h3 { margin: 0 0 16px; font-size: 15px; }
+
+.panel-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.panel-columns .panel { margin-bottom: 0; }
+
+.admin-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.admin-table th {
+  text-align: left;
+  color: var(--muted);
+  font-weight: 600;
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.admin-table td { padding: 12px 8px; border-bottom: 1px solid var(--border); }
+.admin-table tr:last-child td { border-bottom: none; }
+
+.role-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+}
+.role-admin { background: rgba(108,92,231,0.2); color: #c4b5fd; }
+.role-user { background: rgba(0,210,255,0.15); color: #7fe0f5; }
+
+.delete-btn {
+  background: rgba(255,107,107,0.12);
+  border: 1px solid var(--bad);
+  color: #ffb3b3;
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.delete-btn:hover { background: rgba(255,107,107,0.22); }
+.delete-btn:disabled { opacity: 0.4; cursor: default; }
+
+.query-row, .activity-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+.query-row:last-child, .activity-row:last-child { border-bottom: none; }
+.query-count { color: var(--accent2); font-weight: 700; }
+.activity-meta { color: var(--muted); font-size: 11px; }
+
+@media (max-width: 700px) {
+  .stats-grid { grid-template-columns: 1fr; }
+  .panel-columns { grid-template-columns: 1fr; }
+  .admin-table { font-size: 12px; }
+}

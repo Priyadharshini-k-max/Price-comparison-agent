@@ -1,0 +1,27 @@
+[
+  {"id": 1, "site": "Amazon", "name": "iPhone 15 128GB", "category": "Mobile", "price": 65999, "rating": 4.6, "reviews": 12500, "delivery_days": 1, "in_stock": true, "url": "https://amazon.in/iphone-15"},
+  {"id": 2, "site": "Flipkart", "name": "iPhone 15 128GB", "category": "Mobile", "price": 64499, "rating": 4.5, "reviews": 9800, "delivery_days": 2, "in_stock": true, "url": "https://flipkart.com/iphone-15"},
+  {"id": 3, "site": "Croma", "name": "Apple iPhone 15 (128GB)", "category": "Mobile", "price": 66999, "rating": 4.4, "reviews": 3100, "delivery_days": 3, "in_stock": true, "url": "https://croma.com/iphone-15"},
+  {"id": 4, "site": "Reliance Digital", "name": "iPhone 15 128GB Blue", "category": "Mobile", "price": 65499, "rating": 4.5, "reviews": 2200, "delivery_days": 2, "in_stock": false, "url": "https://reliancedigital.in/iphone-15"},
+
+  {"id": 5, "site": "Amazon", "name": "Samsung Galaxy S24 256GB", "category": "Mobile", "price": 74999, "rating": 4.5, "reviews": 8700, "delivery_days": 1, "in_stock": true, "url": "https://amazon.in/galaxy-s24"},
+  {"id": 6, "site": "Flipkart", "name": "Samsung Galaxy S24 256GB", "category": "Mobile", "price": 72999, "rating": 4.4, "reviews": 11200, "delivery_days": 2, "in_stock": true, "url": "https://flipkart.com/galaxy-s24"},
+  {"id": 7, "site": "Croma", "name": "Samsung Galaxy S24 (256GB)", "category": "Mobile", "price": 75999, "rating": 4.3, "reviews": 1800, "delivery_days": 4, "in_stock": true, "url": "https://croma.com/galaxy-s24"},
+
+  {"id": 8, "site": "Amazon", "name": "Sony WH-1000XM5 Headphones", "category": "Audio", "price": 29990, "rating": 4.7, "reviews": 5400, "delivery_days": 1, "in_stock": true, "url": "https://amazon.in/sony-wh1000xm5"},
+  {"id": 9, "site": "Flipkart", "name": "Sony WH-1000XM5 Wireless Headphones", "category": "Audio", "price": 28990, "rating": 4.6, "reviews": 4300, "delivery_days": 2, "in_stock": true, "url": "https://flipkart.com/sony-wh1000xm5"},
+  {"id": 10, "site": "Croma", "name": "Sony WH-1000XM5", "category": "Audio", "price": 30990, "rating": 4.6, "reviews": 900, "delivery_days": 3, "in_stock": true, "url": "https://croma.com/sony-wh1000xm5"},
+  {"id": 11, "site": "Reliance Digital", "name": "Sony WH-1000XM5 Noise Cancelling", "category": "Audio", "price": 27990, "rating": 4.5, "reviews": 650, "delivery_days": 3, "in_stock": true, "url": "https://reliancedigital.in/sony-wh1000xm5"},
+
+  {"id": 12, "site": "Amazon", "name": "Dell XPS 13 Laptop i7 16GB", "category": "Laptop", "price": 124990, "rating": 4.4, "reviews": 2100, "delivery_days": 2, "in_stock": true, "url": "https://amazon.in/dell-xps13"},
+  {"id": 13, "site": "Flipkart", "name": "Dell XPS 13 i7 16GB RAM", "category": "Laptop", "price": 119999, "rating": 4.3, "reviews": 1500, "delivery_days": 3, "in_stock": true, "url": "https://flipkart.com/dell-xps13"},
+  {"id": 14, "site": "Croma", "name": "Dell XPS 13 (i7, 16GB)", "category": "Laptop", "price": 126990, "rating": 4.2, "reviews": 400, "delivery_days": 5, "in_stock": true, "url": "https://croma.com/dell-xps13"},
+
+  {"id": 15, "site": "Amazon", "name": "boAt Airdopes 141 Earbuds", "category": "Audio", "price": 1299, "rating": 4.1, "reviews": 45000, "delivery_days": 1, "in_stock": true, "url": "https://amazon.in/boat-airdopes141"},
+  {"id": 16, "site": "Flipkart", "name": "boAt Airdopes 141 True Wireless", "category": "Audio", "price": 1199, "rating": 4.0, "reviews": 38000, "delivery_days": 1, "in_stock": true, "url": "https://flipkart.com/boat-airdopes141"},
+  {"id": 17, "site": "Reliance Digital", "name": "boAt Airdopes 141", "category": "Audio", "price": 1349, "rating": 4.0, "reviews": 6000, "delivery_days": 2, "in_stock": true, "url": "https://reliancedigital.in/boat-airdopes141"},
+
+  {"id": 18, "site": "Amazon", "name": "OnePlus 12R 256GB", "category": "Mobile", "price": 42999, "rating": 4.5, "reviews": 7600, "delivery_days": 1, "in_stock": true, "url": "https://amazon.in/oneplus-12r"},
+  {"id": 19, "site": "Flipkart", "name": "OnePlus 12R 8GB+256GB", "category": "Mobile", "price": 41999, "rating": 4.4, "reviews": 9100, "delivery_days": 2, "in_stock": true, "url": "https://flipkart.com/oneplus-12r"},
+  {"id": 20, "site": "Croma", "name": "OnePlus 12R (256GB)", "category": "Mobile", "price": 43999, "rating": 4.3, "reviews": 1200, "delivery_days": 3, "in_stock": true, "url": "https://croma.com/oneplus-12r"}
+]

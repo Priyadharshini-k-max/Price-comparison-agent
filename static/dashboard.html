@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Autonomous Price Comparison Agent</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-left">🤖 <span>Price Agent</span></div>
+    <div class="navbar-right">
+      <span id="userGreeting" class="user-greeting"></span>
+      <button id="historyBtn" class="nav-btn">📜 History</button>
+      <a href="/logout" class="nav-btn logout-btn">Logout</a>
+    </div>
+  </nav>
+
+  <div class="wrap">
+    <header>
+      <div class="badge">🤖 Agentic Commerce</div>
+      <h1>Autonomous Price Comparison Agent</h1>
+      <p class="sub">One search. The agent scans multiple stores, scores every listing, and tells you the best deal — with its reasoning.</p>
+    </header>
+
+    <div id="historyPanel" class="history-panel hidden">
+      <h3>📜 Your Recent Searches</h3>
+      <div id="historyList"></div>
+    </div>
+
+    <div class="search-box">
+      <input id="query" type="text" placeholder="e.g. iPhone 15, Sony WH-1000XM5, OnePlus 12R..." />
+      <button id="searchBtn">Run Agent</button>
+    </div>
+
+    <div class="try-list">
+      Try: <button class="chip" data-q="iPhone 15">iPhone 15</button>
+      <button class="chip" data-q="Galaxy S24">Galaxy S24</button>
+      <button class="chip" data-q="Sony WH-1000XM5">Sony Headphones</button>
+      <button class="chip" data-q="Dell XPS 13">Dell XPS 13</button>
+      <button class="chip" data-q="boAt Airdopes">boAt Airdopes</button>
+    </div>
+
+    <div id="status" class="status"></div>
+
+    <div id="reasoning" class="reasoning hidden">
+      <h3>🧠 Agent Reasoning</h3>
+      <ul id="reasoningList"></ul>
+    </div>
+
+    <div id="recommendation" class="recommendation hidden"></div>
+
+    <div id="listings" class="listings"></div>
+  </div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
